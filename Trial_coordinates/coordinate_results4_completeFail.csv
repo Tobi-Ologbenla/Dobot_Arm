@@ -1,0 +1,5 @@
+trial,target_x,target_y,actual_x,actual_y,success,notes
+1,190,-45,160.0,0.0,False,
+2,250,-45,160.0,0.0,False,
+3,160,-17,160.0,0.0,False,
+4,275,-17,160.0,0.0,False,
